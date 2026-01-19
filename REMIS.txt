@@ -1,0 +1,23 @@
+ REMIS - TP Hadoop MapReduce
+
+Nom: Manal et Fatima
+Repository: https://github.com/Manal-Moon8/TP-Hadoop-MapReduce
+
+Contenu:
+- Cluster Hadoop (3 noeuds) via Docker
+- Manipulation HDFS
+- Job 1: WordCount (MapReduce)
+- Job 2: TotalSalesByStore (MapReduce) sur purchases.txt
+
+Commandes d'exécution (dans hadoop-master):
+- WordCount:
+  hdfs dfs -rm -r -f /user/root/output
+  hadoop jar /root/wordcount.jar hadoop.mapreduce.tp1.WordCount /user/root/input/input.txt /user/root/output
+
+- TotalSalesByStore:
+  hdfs dfs -rm -r -f /user/root/out
+  hadoop jar /root/sales.jar /user/root/input/purchases.txt /user/root/out
+
+Résultat:
+- WordCount: /user/root/output/part-r-00000
+- TotalSalesByStore: /user/root/out/part-r-00000
